@@ -1,0 +1,224 @@
+.grid-container {
+  display: grid;
+}
+body {
+  margin: 0;
+  font-family: "Pacifico", cursive;
+  background: #efffe4;
+  overflow-x: hidden;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(to right, #51834b, #9abd48);
+  color: #fff;
+  font-size: 2.5rem;
+}
+.menu {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 100%;
+  margin: 20px 2vw 50px 2vw;
+  float: none;
+  padding: 0;
+}
+.section {
+  margin: 2em 0;
+}
+.item-name {
+    font-family: 'Lemonada', cursive;
+  font-size: 1.9rem;
+  font-weight: 500;
+  font-size: large;
+  color: #4a7c2b;
+}
+.subsection {
+  background: #fff6f0;
+  border-radius: 1.5rem;
+  padding: 1em 1.5em;
+  border: none;
+  cursor: pointer;
+  gap: 1.5em;
+  background-color: var(--color-button, #faffec);
+  max-width: 100%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative;
+}
+
+.order-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #7daf84, #f0a762);
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(255, 232, 156, 0.4);
+}
+
+p {
+  font-size: 0.9rem;
+  color: #7a4c2a;
+  margin: 0.5rem 0;
+}
+div {
+    display: block;
+}
+
+img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  animation: scale 2s infinite;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  display: block;
+}
+.hours {
+  background-color: #e1ff9d;
+  border-left: 5px solid #d4ffc0;
+  padding: 1em;
+  margin-bottom: 2em;
+}
+
+.section {
+  margin-bottom: 2em;
+}
+
+.section h2 {
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 0.2em;
+}
+
+.subsection {
+  margin-bottom: 1em;
+}
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  color: #698f00;
+  margin: 0.5em 0;
+  text-align: center;
+}
+h2 {
+  font-family: 'pacifico', cursive;
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #1a4400;
+  margin-bottom: 0.5em;
+}
+h3 {
+  font-family: 'Lemonada', cursive;
+  font-size: 2rem;
+  color: #4a7c2b;
+}
+p {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1rem;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+li {
+  padding: 0.5em 0;
+  border-bottom: 1px dashed #ddd;
+  align-items: center;
+  grid-gap: 1em;
+  justify-content: space-between;
+}
+
+.item-name {
+  font-weight: 500;
+}
+
+
+.label {
+font-family: pacifico, cursive !important; 
+  font-size: 1em;
+  background-color: #eee;
+  color: #444;
+  border-radius: 5px;
+  padding: 2px 6px;
+  margin-top: 0.5em; ;
+  margin-left: 8px;
+  font-style: italic;
+}
+
+.label.signature {
+  background-color: #d4f5d4;
+  color: #228b22;
+}
+
+.label.new {
+  background-color: #ffe0e0;
+  color: #c00;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #275a2b;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    font-family: 'Lemonada', cursive;
+    font-size: 1rem; 
+    background-color: #f1ffdb;
+    padding: 1em;
+    border-radius: 5px;
+    }
+nav a {
+  text-decoration: none; 
+  color: #333;
+  padding: 0.5em 1em;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}   
+footer {
+  text-align: center;
+}
+@media (max-width: 900px) {
+  .menu {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.2rem;
+  }
+  img {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu {
+    grid-template-columns: 1fr;
+    margin: 10px 1vw;
+  }
+  .menu-item {
+    padding: 1em;
+  }
+  img {
+    max-width: 250px;
+  }
+}
